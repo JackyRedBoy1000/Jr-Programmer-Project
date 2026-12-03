@@ -30,6 +30,7 @@ public abstract class Unit : MonoBehaviour,
         {
             SetColor(MainManager.Instance.TeamColor);
         }
+
     }
 
     void SetColor(Color c)

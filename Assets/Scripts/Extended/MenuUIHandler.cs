@@ -43,6 +43,9 @@ public class MenuUIHandler : MonoBehaviour
         MainManager.Instance.TeamColor = color;
     }
 
+
+    
+
     public void SaveColorClicked()
     {
         MainManager.Instance.SaveColor();

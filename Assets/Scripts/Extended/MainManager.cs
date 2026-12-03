@@ -15,7 +15,7 @@ public class MainManager : MonoBehaviour
     
     private void Awake()
     {
-        if (Instance != null)
+        if(Instance != null)
         {
             Destroy(gameObject);
             return;
@@ -23,14 +23,9 @@ public class MainManager : MonoBehaviour
 
         Instance = this;
         DontDestroyOnLoad(gameObject);
-        
-        TeamColor = Color.white;
-        
-        ResourceDatabase.Init();
-
-        //we try to load the savefile if there is one to retrieve the right color
-        LoadColor();
     }
+
+    
 
     //Code related to saving and loading the color
 
