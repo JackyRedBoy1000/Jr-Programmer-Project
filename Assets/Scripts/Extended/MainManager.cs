@@ -23,6 +23,8 @@ public class MainManager : MonoBehaviour
 
         Instance = this;
         DontDestroyOnLoad(gameObject);
+
+        LoadColor();
     }
 
     
@@ -36,16 +38,17 @@ public class MainManager : MonoBehaviour
     {
         public Color TeamColor;
     }
-    
+
     public void SaveColor()
     {
         SaveData data = new SaveData();
         data.TeamColor = TeamColor;
 
         string json = JsonUtility.ToJson(data);
-        
+
         File.WriteAllText(Application.persistentDataPath + "/savefile.json", json);
     }
+
 
     public void LoadColor()
     {
@@ -58,4 +61,5 @@ public class MainManager : MonoBehaviour
             TeamColor = data.TeamColor;
         }
     }
+
 }
